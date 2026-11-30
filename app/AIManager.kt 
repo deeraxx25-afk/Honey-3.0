@@ -14,8 +14,7 @@ class AIManager(
 
     // Replace this with your Cloudflare Worker URL
     private val serverUrl =
-        "https://YOUR-CLOUDFLARE-WORKER.workers.dev"
-
+        https://honey-3-ai.deeraxx25.workers.dev
     fun ask(message: String) {
 
         executor.execute {
